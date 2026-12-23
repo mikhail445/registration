@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Spotify — music for everyone. Millions of songs, no credit card needed."
+    />
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="site-shell">
+      <header class="header">
+        <a class="brand" href="#home" aria-label="Spotify home">
+          <img src="8ce40.png" alt="Spotify" />
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#music">Music</a>
+          <a class="accent-link" href="#signup">Sign Up</a>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <a href="#login">Log In</a>
+        </nav>
+      </header>
+
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <h1>Music for everyone.</h1>
+          <p>Millions of songs. No credit card needed.</p>
+          <a class="outline-button" href="#signup"><span>GET <strong>SPOTIFY</strong> FREE</span></a>
+        </div>
+        <div class="music-orbit" aria-label="Spotify Music">
+          <div class="app-icon">
+            <img src="9c42f.png" alt="Spotify icon" />
+          </div>
+          <h2>Spotify Music</h2>
+          <p>Music for everyone</p>
+          <span class="price"><span>$ 8.99 <b>/</b> month</span></span>
+        </div>
+      </section>
+
+      <section class="benefits" id="music">
+        <div class="phone-preview">
+          <h2>Enjoy Listening To <em>Music</em></h2>
+          <img class="device-art" src="fg754.png" width="750" height="520" alt="Spotify on desktop, tablet, and phone" />
+        </div>
+        <div class="benefit-list">
+          <p>It’s <strong>easy.</strong></p>
+          <p>It’s <strong>fast.</strong></p>
+          <p>It’s <strong>free.</strong></p>
+        </div>
+      </section>
+
+      <section class="artists">
+        <div class="artists-texture" aria-hidden="true"></div>
+        <h2 lang="ru"><span class="artists-highlight">ПОПУЛЯРНАЯ</span> МУЗЫКА</h2>
+        <div class="artist-grid">
+          <figure>
+            <img class="weekend" src="a581c.png" alt="The Weekend" />
+            <figcaption>The Weekend</figcaption>
+          </figure>
+          <figure>
+            <img class="gaga" src="8b139.png" alt="Lady Gaga" />
+            <figcaption>Lady Gaga</figcaption>
+          </figure>
+          <figure>
+            <img class="queen" src="92b00.png" alt="Queen" />
+            <figcaption>Queen</figcaption>
+          </figure>
+          <figure>
+            <img class="mars" src="a3762.png" alt="Bruno Mars" />
+            <figcaption>Bruno Mars</figcaption>
+          </figure>
+          <figure>
+            <img class="anna" src="87df1.png" alt="Rihanna" />
+            <figcaption>Rihanna</figcaption>
+          </figure>
+          <figure>
+            <img class="west" src="42776.png" alt="Kanye West" />
+            <figcaption>Kanye West</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="account-section" id="login">
+        <div class="login-card">
+          <img class="login-texture" src="20969.png" alt="" />
+          <div class="login-content">
+            <h2>Log in to Spotify</h2>
+            <form>
+              <label for="email">Email or username</label>
+              <input id="email" type="text" placeholder="Email or username" />
+
+              <label for="password">Password</label>
+              <span class="password-field">
+                <input id="password" type="password" placeholder="Password" />
+                <img src="78e5b.png" alt="" />
+              </span>
+
+              <label class="remember">
+                <input type="checkbox" checked />
+                <span class="toggle-dot">
+                  <img src="c16a0.svg" alt="" />
+                </span>
+                Remember me
+              </label>
+
+              <button class="login-button" type="submit">Log In</button>
+              <a class="forgot" href="#">Forgot your password?</a>
+
+              <button class="social-login" type="button">
+                <img src="bcac0.png" alt="" />
+                <span>Continue with Google</span>
+              </button>
+              <button class="social-login" type="button">
+                <svg viewBox="164 47 832 1002" aria-hidden="true" focusable="false">
+                  <image href="90795.png" width="1200" height="1200" />
+                </svg>
+                <span>Continue with Apple</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="social-panel">
+          <svg class="waveform" viewBox="268 157 454 82" role="img" aria-label="Spotify audio waveform">
+            <defs>
+              <mask id="waveform-shape" x="268" y="157" width="454" height="82" maskUnits="userSpaceOnUse" style="mask-type: alpha">
+                <image href="70dd9.png" width="989" height="396" />
+              </mask>
+            </defs>
+            <rect x="268" y="157" width="454" height="82" fill="currentColor" mask="url(#waveform-shape)" />
+          </svg>
+          <h2>Follow us online for updates.</h2>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="94 94 286 286" aria-hidden="true" focusable="false">
+                <image href="d4a2c.png" width="474" height="474" />
+              </svg>
+            </a>
+            <a href="#" aria-label="X">
+              <svg viewBox="207 212 518 520" aria-hidden="true" focusable="false">
+                <image href="25562.png" width="736" height="736" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="222 222 1558 1574" aria-hidden="true" focusable="false">
+                <image href="5bce7.png" width="2000" height="2000" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer" id="signup">
+        <img class="footer-texture" src="20969.png" alt="" />
+        <a class="brand footer-brand" href="#home">
+          <img src="8ce40.png" alt="Spotify" />
+        </a>
+        <div class="footer-column">
+          <h3>Company</h3>
+          <a href="#">About</a>
+          <a href="#">Jobs</a>
+          <a href="#">For the record</a>
+        </div>
+        <div class="footer-column">
+          <h3>Community</h3>
+          <a href="#">For Artists</a>
+          <a href="#">For Creators</a>
+          <a href="#">For Authors</a>
+        </div>
+        <div class="footer-column">
+          <h3>Useful links</h3>
+          <a href="#">Support</a>
+          <a href="#">Web Player</a>
+          <a href="#">Free Mobile App</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
